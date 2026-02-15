@@ -16,7 +16,7 @@ A clean and modular Python CLI application that integrates with the OpenLibrary 
 
 ## 🛠 Technologies Used
 
-- Python 3.9+
+- Python 3.11
 - requests
 - argparse
 - csv
